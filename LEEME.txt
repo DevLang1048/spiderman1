@@ -1,0 +1,21 @@
+MOD TELARAÑAS - Minecraft Java 26.3 (Fabric)
+
+COMPILAR SIN INSTALAR NADA (GitHub)
+1. Crea un repositorio en github.com y sube TODO el contenido de esta carpeta
+   (incluida la carpeta .github; si no sube, crea a mano el archivo .github/workflows/build.yml).
+2. Pestaña Actions > Compilar mod > espera la palomita verde.
+3. Descarga "mod-telaranas" (abajo, en Artifacts) y descomprímelo.
+
+COMPILAR EN TU PC: instala JDK 25 y Gradle 9.6.0, abre la carpeta y ejecuta: gradle build
+El mod queda en build/libs/
+
+INSTALAR
+Fabric Loader 0.19.5 para 26.3, y en la carpeta mods: este jar + Fabric API (0.161.0+26.3 o más nueva).
+
+CONTROLES
+Tecla Y = activar o desactivar el modo telarañas (empieza apagado)
+Con el modo activado (con HILO en la mano principal; /give @s string)
+Clic derecho apuntando a un bloque = lanzar telaraña
+Clic derecho otra vez = soltar con impulso
+Shift = recoger la telaraña (te jala)
+En servidor dedicado: pon allow-flight=true
